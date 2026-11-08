@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jean Pool Huaman De La Cruz | Estudiante de Ingeniería de Software</title>
+    <meta name="description" content="Portafolio de Jean Pool Huaman De La Cruz, estudiante de octavo ciclo de Ingeniería de Software en la UPC (Lima, Perú). Desarrollo web, backend y móvil con Angular, Spring Boot, FastAPI y Flutter.">
+    <meta name="author" content="Jean Pool Huaman De La Cruz">
+    <meta name="theme-color" content="#06080D">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:title" content="Jean Pool Huaman De La Cruz | Ingeniería de Software">
+    <meta property="og:description" content="Estudiante de Ingeniería de Software en la UPC. Desarrollo web, backend y móvil.">
+    <meta property="og:image" content="images/og/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script>
+        document.documentElement.classList.remove('no-js');
+        document.documentElement.classList.add('js');
+        // las animaciones solo se preparan si el sistema no pide reducir movimiento
+        if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            document.documentElement.classList.add('anim');
+        }
+        // respaldo: si las animaciones no arrancan, el contenido se muestra igual
+        setTimeout(function () {
+            document.documentElement.classList.add('is-loaded');
+            if (!window.gsap) document.documentElement.classList.remove('anim');
+        }, 3000);
+    </script>
+
+    <!-- tipografía autoalojada (Archivo, variable, subconjunto latino) -->
+    <link rel="preload" href="fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/jetbrainsmono-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- favicons -->
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="preload" as="image" href="images/profile/jean-pool-sonrisa-560.webp" type="image/webp" imagesrcset="images/profile/jean-pool-sonrisa-560.webp 560w, images/profile/jean-pool-sonrisa.webp 900w" imagesizes="(min-width: 900px) 34vw, 80vw">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jean Pool Huaman De La Cruz",
+        "jobTitle": "Estudiante de Ingeniería de Software",
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad Peruana de Ciencias Aplicadas (UPC)"
+        },
+        "address": { "@type": "PostalAddress", "addressLocality": "Lima", "addressCountry": "PE" },
+        "knowsAbout": ["Java", "Python", "Dart", "JavaScript", "TypeScript", "Angular", "Vue.js", "Flutter", "Spring Boot", "FastAPI", "MySQL", "SQL", "IA generativa", "Prompt engineering", "Redes de computadoras", "Liderazgo de equipos"],
+        "sameAs": [
+            "https://github.com/charlie404x",
+            "https://www.linkedin.com/in/jean-pool-huaman-de-la-cruz-9bb928407/"
+        ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- sprite de iconos -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="u-hidden" aria-hidden="true">
+        <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></symbol>
+        <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h10"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0-5-5m5 5-5 5"/></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14 5h5v5M19 5l-8 8M17 14v5H5V7h5"/></symbol>
+    </svg>
+
+    <!-- fondo: aurora de luz, rejilla técnica y grano -->
+    <div class="backdrop" aria-hidden="true">
+        <div class="backdrop__aurora"><span></span><span></span><span></span></div>
+        <div class="backdrop__grid"></div>
+        <div class="backdrop__grain"></div>
+    </div>
+
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <!-- # header
+    ================================================== -->
+    <header class="site-header" data-header>
+        <div class="container site-header__inner">
+            <a class="site-header__brand" href="#inicio" aria-label="Jean Pool Huaman, ir al inicio">
+                <picture>
+                    <source type="image/webp" srcset="images/brand/jp-logo-72.webp 2x, images/brand/jp-logo-108.webp 3x">
+                    <img class="site-header__logo" src="images/brand/jp-logo-72.png" srcset="images/brand/jp-logo-72.png 2x, images/brand/jp-logo-108.png 3x" width="36" height="36" alt="">
+                </picture>
+                <span>Jean Pool Huaman</span>
+            </a>
+
+            <button class="site-header__toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+                <span class="site-header__toggle-bars" aria-hidden="true"></span>
+                <span class="u-sr-only">Abrir menú</span>
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Principal" data-nav>
+                <ul class="site-nav__list">
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#formacion">Formación</a></li>
+                    <li><a href="#certificaciones">Certificaciones</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="scroll-progress" aria-hidden="true" data-scroll-progress></div>
+    </header>
+
+    <main id="main">
+
+        <!-- # hero
+        ================================================== -->
+        <section class="hero" id="inicio" aria-labelledby="hero-title" data-section>
+            <div class="container hero__inner">
+
+                <h1 class="hero__name" id="hero-title">
+                    <span class="hero__name-line">Jean Pool</span>
+                    <span class="hero__name-line">Huaman</span>
+                    <span class="hero__name-line">De La Cruz</span>
+                </h1>
+
+                <div class="hero__body">
+                    <p class="hero__role">Estudiante de Ingeniería de Software en la UPC</p>
+                    <p class="hero__lead">
+                        Desarrollo aplicaciones web, servicios backend y apps móviles: modelo los datos,
+                        expongo la lógica como API REST y construyo la interfaz que la consume.
+                    </p>
+                    <p class="hero__status">Busco mi primera práctica preprofesional. Lima, Perú.</p>
+
+                    <div class="hero__actions">
+                        <a class="btn btn--solid" href="#proyectos">Ver proyectos</a>
+                        <a class="btn btn--line" href="assets/cv/CV_Jean_Pool_Huaman_De_La_Cruz.pdf" download>
+                            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                            Descargar CV
+                        </a>
+                    </div>
+
+                    <ul class="social" aria-label="Perfiles">
+                        <li>
+                            <a href="https://github.com/charlie404x" target="_blank" rel="noopener">
+                                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                                GitHub
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/jean-pool-huaman-de-la-cruz-9bb928407/" target="_blank" rel="noopener">
+                                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                                LinkedIn
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <figure class="hero__portrait">
+                    <svg class="hero__orbits" viewBox="0 0 400 400" aria-hidden="true">
+                        <ellipse cx="200" cy="200" rx="196" ry="70" />
+                        <ellipse cx="200" cy="200" rx="196" ry="70" transform="rotate(60 200 200)" />
+                        <ellipse cx="200" cy="200" rx="196" ry="70" transform="rotate(-60 200 200)" />
+                        <circle class="hero__orbit-dot" r="4" cx="396" cy="200" />
+                    </svg>
+                    <div class="hero__plate">
+                        <picture>
+                        <source type="image/webp" srcset="images/profile/jean-pool-sonrisa-560.webp 560w, images/profile/jean-pool-sonrisa.webp 900w" sizes="(min-width: 900px) 34vw, 80vw">
+                        <img src="images/profile/jean-pool-sonrisa.png"
+                             srcset="images/profile/jean-pool-sonrisa-560.png 560w, images/profile/jean-pool-sonrisa.png 900w"
+                             sizes="(min-width: 900px) 34vw, 80vw"
+                             width="900" height="1053"
+                             alt="Jean Pool Huaman De La Cruz sonriendo"
+                             fetchpriority="high">
+                    </picture>
+                    </div>
+                    <figcaption class="hero__tag">
+                        <span>UPC</span>
+                        <span>Ing. de Software</span>
+                        <span>8.º ciclo</span>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+
+        <!-- # sobre mí
+        ================================================== -->
+        <section class="section about" id="sobre-mi" aria-labelledby="about-title" data-section>
+            <div class="container about__inner">
+
+                <figure class="about__photo">
+                    <picture>
+                        <source type="image/webp" srcset="images/profile/jean-pool-retrato-560.webp 560w, images/profile/jean-pool-retrato.webp 900w" sizes="(min-width: 900px) 28vw, 70vw">
+                        <img src="images/profile/jean-pool-retrato-560.png"
+                             srcset="images/profile/jean-pool-retrato-560.png 560w, images/profile/jean-pool-retrato.png 900w"
+                             sizes="(min-width: 900px) 28vw, 70vw"
+                             width="560" height="582"
+                             alt="Retrato de Jean Pool Huaman De La Cruz con camiseta negra"
+                             loading="lazy" decoding="async">
+                    </picture>
+                </figure>
+
+                <div class="about__text">
+                    <h2 class="section__title" id="about-title">Sobre mí</h2>
+
+                    <div class="prose">
+                        <p>
+                            Curso el octavo ciclo de Ingeniería de Software en la Universidad Peruana de Ciencias
+                            Aplicadas. En la carrera he construido aplicaciones web y móviles completas, conectadas
+                            a servicios REST y a bases de datos relacionales.
+                        </p>
+                        <p>
+                            Trabajo por capas. En el backend uso Java con Spring Boot y Python con FastAPI; en el
+                            cliente, Angular para la web y Flutter para móvil; y MySQL para persistir los datos.
+                            Me apoyo en programación orientada a objetos, patrones de diseño, UML y la
+                            arquitectura cliente-servidor para que cada capa tenga una responsabilidad clara.
+                        </p>
+                        <p>
+                            Mis proyectos parten de problemas concretos: ordenar la operación de una clínica
+                            veterinaria, facilitar el acceso a apoyo psicológico y ayudar a pequeños productores
+                            a decidir qué cultivar. Trabajo en equipo con Git, GitHub y Scrum.
+                        </p>
+                        <p>
+                            Fuera de la malla curricular completé la especialización de IBM en IA generativa,
+                            los cursos de Google sobre soporte TI, redes y sistemas operativos, y el programa de
+                            liderazgo de equipos de la University of Michigan.
+                        </p>
+                        <p>
+                            Ahora busco una práctica preprofesional donde aportar esta base técnica y seguir
+                            aprendiendo dentro de un equipo de desarrollo.
+                        </p>
+                    </div>
+
+                    <dl class="facts">
+                        <div class="facts__row">
+                            <dt>Universidad</dt>
+                            <dd>Universidad Peruana de Ciencias Aplicadas (UPC)</dd>
+                        </div>
+                        <div class="facts__row">
+                            <dt>Carrera</dt>
+                            <dd>Ingeniería de Software, 8.º ciclo</dd>
+                        </div>
+                        <div class="facts__row">
+                            <dt>Ubicación</dt>
+                            <dd>Lima, Perú. Modalidad remota o presencial</dd>
+                        </div>
+                        <div class="facts__row">
+                            <dt>Idiomas</dt>
+                            <dd>Español nativo, inglés intermedio en formación</dd>
+                        </div>
+                    </dl>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- # habilidades
+        ================================================== -->
+        <section class="section skills" id="habilidades" aria-labelledby="skills-title" data-section>
+            <div class="container">
+
+                <div class="section__head">
+                    <h2 class="section__title" id="skills-title">Habilidades técnicas</h2>
+                    <p class="section__intro">
+                        Ordenadas según la capa del sistema donde las uso. Elige un proyecto para ver
+                        qué tecnologías empleé en él.
+                    </p>
+                </div>
+
+                <div class="filter" role="group" aria-label="Resaltar tecnologías por proyecto" data-stack-filter>
+                    <button class="filter__btn" type="button" aria-pressed="true" data-filter="all">Todas</button>
+                    <button class="filter__btn" type="button" aria-pressed="false" data-filter="petcare">PetCare</button>
+                    <button class="filter__btn" type="button" aria-pressed="false" data-filter="neurozen">NeuroZen</button>
+                    <button class="filter__btn" type="button" aria-pressed="false" data-filter="agrosmart">AgroSMART</button>
+                </div>
+
+                <div class="stack glass" data-stack data-glow>
+                    <div class="stack__layers">
+                        <div class="stack__layer">
+                            <h3 class="stack__label">Frontend</h3>
+                            <ul class="stack__techs">
+                                <li data-used="petcare">Angular</li>
+                                <li>Vue.js</li>
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                            </ul>
+                        </div>
+                        <div class="stack__layer">
+                            <h3 class="stack__label">Desarrollo móvil</h3>
+                            <ul class="stack__techs">
+                                <li data-used="neurozen agrosmart">Flutter</li>
+                            </ul>
+                        </div>
+                        <div class="stack__layer">
+                            <h3 class="stack__label">Backend</h3>
+                            <ul class="stack__techs">
+                                <li data-used="petcare neurozen">Spring Boot</li>
+                                <li data-used="agrosmart">FastAPI</li>
+                            </ul>
+                        </div>
+                        <div class="stack__layer">
+                            <h3 class="stack__label">Bases de datos</h3>
+                            <ul class="stack__techs">
+                                <li data-used="petcare neurozen">MySQL</li>
+                                <li>SQL</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="stack__cross">
+                        <h3 class="stack__label">Lenguajes</h3>
+                        <p class="stack__note">Atraviesan todas las capas</p>
+                        <ul class="stack__techs stack__techs--column">
+                            <li data-used="petcare neurozen">Java</li>
+                            <li data-used="agrosmart">Python</li>
+                            <li data-used="neurozen agrosmart">Dart</li>
+                            <li>JavaScript</li>
+                            <li>TypeScript</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="skills__extra">
+                    <div>
+                        <h3 class="skills__extra-title">Herramientas</h3>
+                        <ul class="inline-list">
+                            <li data-used="petcare">Git</li>
+                            <li data-used="petcare">GitHub</li>
+                            <li>Visual Studio Code</li>
+                            <li>IntelliJ IDEA</li>
+                            <li>Android Studio</li>
+                            <li>Postman</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="skills__extra-title">Fundamentos</h3>
+                        <ul class="inline-list">
+                            <li>Programación orientada a objetos</li>
+                            <li data-used="petcare neurozen agrosmart">APIs REST</li>
+                            <li data-used="petcare">Arquitectura cliente-servidor</li>
+                            <li>UML</li>
+                            <li>Scrum</li>
+                            <li>Git Flow</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="skills__extra-title">IA generativa</h3>
+                        <ul class="inline-list">
+                            <li>Prompt engineering</li>
+                            <li>Modelos fundacionales (GPT, DALL-E, IBM Granite)</li>
+                            <li>IBM watsonx</li>
+                            <li>Hugging Face</li>
+                            <li>ChatGPT</li>
+                            <li>Uso ético de la IA</li>
+                            <li>Agentes de IA (introducción)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="skills__extra-title">Redes y sistemas</h3>
+                        <ul class="inline-list">
+                            <li>Redes de computadoras (TCP/IP)</li>
+                            <li>Sistemas operativos Windows y Linux</li>
+                            <li>Línea de comandos</li>
+                            <li>Soporte técnico</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <p class="u-sr-only" aria-live="polite" data-stack-status></p>
+            </div>
+        </section>
+
+
+        <!-- # proyectos
+        ================================================== -->
+        <section class="section projects" id="proyectos" aria-labelledby="projects-title" data-section>
+            <div class="container">
+
+                <div class="section__head">
+                    <h2 class="section__title" id="projects-title">Proyectos</h2>
+                    <p class="section__intro">
+                        Proyectos académicos desarrollados durante la carrera. Cada uno muestra cómo se
+                        conectan sus capas y en qué participé.
+                    </p>
+                </div>
+
+                <!-- PetCare -->
+                <article class="project glass" data-glow aria-labelledby="p-petcare">
+                    <div class="project__info">
+                        <p class="project__kind">Plataforma web</p>
+                        <h3 class="project__name" id="p-petcare">PetCare</h3>
+                        <p class="project__desc">
+                            Gestión de clínicas veterinarias en un solo sistema: mascotas, historial médico,
+                            reserva de citas y pagos.
+                        </p>
+                        <p class="project__role">
+                            Participé en el desarrollo full stack, en los módulos de mascotas, historiales
+                            médicos y reservas de citas.
+                        </p>
+                        <div class="project__actions">
+                            <button class="btn btn--solid-inv" type="button" data-dialog-open="dlg-petcare">Ver detalle de PetCare</button>
+                            <a class="link-ext" href="https://github.com/charlie404x/Petcare-Froentend-fake" target="_blank" rel="noopener">
+                                Repositorio
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="arch" role="img" aria-label="Arquitectura de PetCare: cliente web en Angular, API REST con Java y Spring Boot, base de datos MySQL">
+                        <div class="arch__layer"><span class="arch__label">Cliente web</span><span class="arch__tech">Angular</span></div>
+                        <div class="arch__layer"><span class="arch__label">API REST</span><span class="arch__tech">Java, Spring Boot</span></div>
+                        <div class="arch__layer"><span class="arch__label">Datos</span><span class="arch__tech">MySQL</span></div>
+                    </div>
+                </article>
+
+                <!-- NeuroZen -->
+                <article class="project glass" data-glow aria-labelledby="p-neurozen">
+                    <div class="project__info">
+                        <p class="project__kind">Aplicación móvil</p>
+                        <h3 class="project__name" id="p-neurozen">NeuroZen</h3>
+                        <p class="project__desc">
+                            Gestión de citas de atención psicológica: conecta a pacientes con profesionales
+                            disponibles y con una comunidad de apoyo.
+                        </p>
+                        <p class="project__role">
+                            Desarrollé componentes de la app y las funciones de autenticación, consulta de
+                            profesionales disponibles y reserva de citas.
+                        </p>
+                        <div class="project__actions">
+                            <button class="btn btn--solid-inv" type="button" data-dialog-open="dlg-neurozen">Ver detalle de NeuroZen</button>
+                        </div>
+                    </div>
+
+                    <div class="arch" role="img" aria-label="Arquitectura de NeuroZen: app móvil en Flutter, API REST con Java y Spring Boot, base de datos MySQL">
+                        <div class="arch__layer"><span class="arch__label">App móvil</span><span class="arch__tech">Flutter, Dart</span></div>
+                        <div class="arch__layer"><span class="arch__label">API REST</span><span class="arch__tech">Java, Spring Boot</span></div>
+                        <div class="arch__layer"><span class="arch__label">Datos</span><span class="arch__tech">MySQL</span></div>
+                    </div>
+                </article>
+
+                <!-- AgroSMART -->
+                <article class="project glass" data-glow aria-labelledby="p-agrosmart">
+                    <div class="project__info">
+                        <p class="project__kind">Aplicación móvil</p>
+                        <h3 class="project__name" id="p-agrosmart">AgroSMART</h3>
+                        <p class="project__desc">
+                            Agricultura inteligente: recomienda cultivos según las condiciones de cada terreno,
+                            a partir de un modelo de Machine Learning expuesto como API.
+                        </p>
+                        <p class="project__role">
+                            Implementé el backend en FastAPI que expone las recomendaciones e integré el
+                            servicio con la app en Flutter.
+                        </p>
+                        <div class="project__actions">
+                            <button class="btn btn--solid-inv" type="button" data-dialog-open="dlg-agrosmart">Ver detalle de AgroSMART</button>
+                        </div>
+                    </div>
+
+                    <div class="arch" role="img" aria-label="Arquitectura de AgroSMART: app móvil en Flutter, API REST con Python y FastAPI, modelo de recomendación de cultivos">
+                        <div class="arch__layer"><span class="arch__label">App móvil</span><span class="arch__tech">Flutter, Dart</span></div>
+                        <div class="arch__layer"><span class="arch__label">API REST</span><span class="arch__tech">Python, FastAPI</span></div>
+                        <div class="arch__layer"><span class="arch__label">Recomendación</span><span class="arch__tech">Modelo de Machine Learning</span></div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- # formación
+        ================================================== -->
+        <section class="section education" id="formacion" aria-labelledby="edu-title" data-section>
+            <div class="container education__inner">
+                <h2 class="section__title" id="edu-title">Formación</h2>
+
+                <div class="education__body glass" data-glow>
+                    <div class="education__school">
+                        <h3 class="education__degree">Ingeniería de Software</h3>
+                        <p class="education__place">Universidad Peruana de Ciencias Aplicadas (UPC), Lima</p>
+                        <p class="education__state">Pregrado en curso. Actualmente en octavo ciclo.</p>
+                    </div>
+
+                    <div class="education__courses">
+                        <h3 class="skills__extra-title">Cursos relevantes</h3>
+                        <ul class="course-list">
+                            <li>Diseño y Patrones de Software</li>
+                            <li>Aplicaciones Web</li>
+                            <li>Aplicaciones para Dispositivos Móviles</li>
+                            <li>Desarrollo de Aplicaciones Open Source</li>
+                            <li>Gerencia de Proyectos en Computación</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- # certificaciones
+        ================================================== -->
+        <section class="section certs" id="certificaciones" aria-labelledby="certs-title" data-section>
+            <div class="container">
+
+                <div class="section__head">
+                    <h2 class="section__title" id="certs-title">Certificaciones</h2>
+                    <p class="section__intro">
+                        Formación complementaria a la carrera, agrupada por área. Elige un área para
+                        ver qué aprendí y verificar cada certificado.
+                    </p>
+                </div>
+
+                <ul class="area-list">
+                    <li>
+                        <button class="area glass" data-glow type="button" data-dialog-open="dlg-cert-ia">
+                            <span class="area__title">IA generativa y agentes</span>
+                            <span class="area__meta">IBM y BIG school. 6 certificados</span>
+                            <span class="area__cta" aria-hidden="true">
+                                Ver detalle
+                                <svg class="icon"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="area glass" data-glow type="button" data-dialog-open="dlg-cert-ti">
+                            <span class="area__title">Soporte TI, redes y sistemas operativos</span>
+                            <span class="area__meta">Google. 3 certificados</span>
+                            <span class="area__cta" aria-hidden="true">
+                                Ver detalle
+                                <svg class="icon"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="area glass" data-glow type="button" data-dialog-open="dlg-cert-lid">
+                            <span class="area__title">Liderazgo de equipos</span>
+                            <span class="area__meta">University of Michigan. 5 certificados</span>
+                            <span class="area__cta" aria-hidden="true">
+                                Ver detalle
+                                <svg class="icon"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                    </li>
+                    <li>
+                        <button class="area glass" data-glow type="button" data-dialog-open="dlg-cert-mkt">
+                            <span class="area__title">Marketing digital</span>
+                            <span class="area__meta">Meta. 5 certificados</span>
+                            <span class="area__cta" aria-hidden="true">
+                                Ver detalle
+                                <svg class="icon"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+
+        <!-- # contacto
+        ================================================== -->
+        <section class="section contact" id="contacto" aria-labelledby="contact-title" data-section>
+            <div class="container contact__inner">
+
+                <div class="contact__intro">
+                    <h2 class="section__title" id="contact-title">Contacto</h2>
+                    <p class="section__intro">
+                        Estoy disponible para prácticas preprofesionales en desarrollo web, backend o móvil.
+                        Escríbeme por correo o con el formulario.
+                    </p>
+
+                    <ul class="contact__list">
+                        <li class="contact__item">
+                            <span class="contact__label">Correo</span>
+                            <a class="contact__value" href="mailto:jeanpool192021@gmail.com" data-email>jeanpool192021@gmail.com</a>
+                            <button class="btn-icon" type="button" data-copy="jeanpool192021@gmail.com">
+                                <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+                                <span>Copiar</span>
+                            </button>
+                        </li>
+                        <li class="contact__item">
+                            <span class="contact__label">LinkedIn</span>
+                            <a class="contact__value" href="https://www.linkedin.com/in/jean-pool-huaman-de-la-cruz-9bb928407/" target="_blank" rel="noopener">jean-pool-huaman-de-la-cruz</a>
+                        </li>
+                        <li class="contact__item">
+                            <span class="contact__label">GitHub</span>
+                            <a class="contact__value" href="https://github.com/charlie404x" target="_blank" rel="noopener">charlie404x</a>
+                        </li>
+                        <li class="contact__item">
+                            <span class="contact__label">CV</span>
+                            <a class="contact__value" href="assets/cv/CV_Jean_Pool_Huaman_De_La_Cruz.pdf" download>Descargar en PDF</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="form glass" data-glow action="https://formsubmit.co/jeanpool192021@gmail.com" method="POST" novalidate data-contact-form>
+                    <input type="hidden" name="_subject" value="Nuevo mensaje desde el portafolio">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <!-- trampa anti-spam: los humanos no la ven -->
+                    <div class="u-hidden" aria-hidden="true">
+                        <label for="f-honey">No completar</label>
+                        <input id="f-honey" type="text" name="_honey" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <div class="form__field">
+                        <label for="f-name">Nombre</label>
+                        <input id="f-name" name="nombre" type="text" autocomplete="name" required maxlength="80" aria-describedby="f-name-error">
+                        <p class="form__error" id="f-name-error" data-error-for="f-name"></p>
+                    </div>
+
+                    <div class="form__field">
+                        <label for="f-email">Correo</label>
+                        <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="120" aria-describedby="f-email-error">
+                        <p class="form__error" id="f-email-error" data-error-for="f-email"></p>
+                    </div>
+
+                    <div class="form__field">
+                        <label for="f-message">Mensaje</label>
+                        <textarea id="f-message" name="mensaje" rows="5" required minlength="10" maxlength="2000" aria-describedby="f-message-error"></textarea>
+                        <p class="form__error" id="f-message-error" data-error-for="f-message"></p>
+                    </div>
+
+                    <button class="btn btn--solid form__submit" type="submit" data-submit>Enviar mensaje</button>
+                    <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- # footer
+    ================================================== -->
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <p>&copy; <span data-year>2026</span> Jean Pool Huaman De La Cruz</p>
+            <p>
+                Construido sobre la plantilla
+                <a href="https://styleshout.com/" target="_blank" rel="noopener">Hudson de StyleShout</a>
+            </p>
+            <a class="site-footer__top" href="#inicio">Volver arriba</a>
+        </div>
+    </footer>
+
+
+    <!-- # detalle de proyectos (diálogos nativos)
+    ================================================== -->
+    <dialog class="dialog" id="dlg-petcare" aria-labelledby="dlg-petcare-title">
+        <div class="dialog__inner">
+            <header class="dialog__head">
+                <div>
+                    <p class="project__kind">Plataforma web</p>
+                    <h3 class="dialog__title" id="dlg-petcare-title">PetCare</h3>
+                </div>
+                <button class="dialog__close" type="button" data-dialog-close>
+                    <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+                    <span class="u-sr-only">Cerrar detalle de PetCare</span>
+                </button>
+            </header>
+
+            <div class="dialog__grid">
+                <section>
+                    <h4>Problema</h4>
+                    <p>Las clínicas veterinarias pequeñas y medianas gestionan citas, historiales médicos y pagos de forma manual o con herramientas desconectadas entre sí, lo que provoca pérdida de información y esperas innecesarias.</p>
+                </section>
+                <section>
+                    <h4>Objetivo</h4>
+                    <p>Centralizar la operación de la clínica en una sola plataforma web.</p>
+                </section>
+                <section>
+                    <h4>Funcionalidades</h4>
+                    <ul>
+                        <li>Gestión de mascotas</li>
+                        <li>Historial médico</li>
+                        <li>Reserva de citas</li>
+                        <li>Pagos</li>
+                        <li>Dashboard administrativo</li>
+                        <li>Integración IoT para monitoreo remoto de mascotas</li>
+                    </ul>
+                </section>
+                <section>
+                    <h4>Mi participación</h4>
+                    <p>Participé en el desarrollo de la solución full stack. Colaboré en los módulos de gestión de mascotas, historiales médicos y reservas de citas, con un backend que expone servicios REST conectados a MySQL.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Arquitectura</h4>
+                    <p>Cliente-servidor: la interfaz en Angular consume una API REST construida con Java y Spring Boot, que persiste los datos en MySQL.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Tecnologías</h4>
+                    <ul class="inline-list">
+                        <li>Angular</li><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>API REST</li><li>Git</li><li>GitHub</li>
+                    </ul>
+                </section>
+            </div>
+
+            <footer class="dialog__foot">
+                <a class="link-ext" href="https://github.com/charlie404x/Petcare-Froentend-fake" target="_blank" rel="noopener">
+                    Ver repositorio en GitHub
+                    <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                </a>
+            </footer>
+        </div>
+    </dialog>
+
+    <dialog class="dialog" id="dlg-neurozen" aria-labelledby="dlg-neurozen-title">
+        <div class="dialog__inner">
+            <header class="dialog__head">
+                <div>
+                    <p class="project__kind">Aplicación móvil</p>
+                    <h3 class="dialog__title" id="dlg-neurozen-title">NeuroZen</h3>
+                </div>
+                <button class="dialog__close" type="button" data-dialog-close>
+                    <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+                    <span class="u-sr-only">Cerrar detalle de NeuroZen</span>
+                </button>
+            </header>
+
+            <div class="dialog__grid">
+                <section>
+                    <h4>Problema</h4>
+                    <p>Acceder a apoyo psicológico profesional suele ser complicado por la falta de plataformas simples que conecten a pacientes con profesionales disponibles y con una comunidad de acompañamiento.</p>
+                </section>
+                <section>
+                    <h4>Objetivo</h4>
+                    <p>Facilitar la búsqueda de profesionales y la reserva de citas de atención psicológica desde el celular.</p>
+                </section>
+                <section>
+                    <h4>Funcionalidades</h4>
+                    <ul>
+                        <li>Autenticación de usuarios</li>
+                        <li>Profesionales y su disponibilidad</li>
+                        <li>Reserva de citas</li>
+                        <li>Comunidad</li>
+                        <li>Recursos educativos</li>
+                    </ul>
+                </section>
+                <section>
+                    <h4>Mi participación</h4>
+                    <p>Desarrollé componentes de la aplicación móvil y las funcionalidades de autenticación, consulta de profesionales disponibles y reserva de citas, integradas con servicios REST.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Arquitectura</h4>
+                    <p>La app en Flutter consume una API REST construida con Java y Spring Boot, que persiste los datos en MySQL.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Tecnologías</h4>
+                    <ul class="inline-list">
+                        <li>Flutter</li><li>Dart</li><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>API REST</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="dialog" id="dlg-agrosmart" aria-labelledby="dlg-agrosmart-title">
+        <div class="dialog__inner">
+            <header class="dialog__head">
+                <div>
+                    <p class="project__kind">Aplicación móvil</p>
+                    <h3 class="dialog__title" id="dlg-agrosmart-title">AgroSMART</h3>
+                </div>
+                <button class="dialog__close" type="button" data-dialog-close>
+                    <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+                    <span class="u-sr-only">Cerrar detalle de AgroSMART</span>
+                </button>
+            </header>
+
+            <div class="dialog__grid">
+                <section>
+                    <h4>Problema</h4>
+                    <p>Los pequeños productores agrícolas suelen decidir qué cultivar sin herramientas de apoyo basadas en datos, lo que reduce la eficiencia y el rendimiento de sus tierras.</p>
+                </section>
+                <section>
+                    <h4>Objetivo</h4>
+                    <p>Ofrecer recomendaciones de cultivo según las condiciones agrícolas de cada usuario.</p>
+                </section>
+                <section>
+                    <h4>Funcionalidades</h4>
+                    <ul>
+                        <li>Recomendación de cultivos según condiciones agrícolas</li>
+                        <li>Información de apoyo para la toma de decisiones</li>
+                    </ul>
+                </section>
+                <section>
+                    <h4>Mi participación</h4>
+                    <p>Implementé un backend con FastAPI que expone recomendaciones sobre cultivos mediante una API REST e integré ese servicio con la aplicación móvil en Flutter.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Arquitectura</h4>
+                    <p>Un backend en Python con FastAPI expone un modelo de Machine Learning para recomendación de cultivos, consumido por la app móvil en Flutter.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Tecnologías</h4>
+                    <ul class="inline-list">
+                        <li>Flutter</li><li>Dart</li><li>Python</li><li>FastAPI</li><li>API REST</li><li>Machine Learning</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="dialog" id="dlg-cert-ia" aria-labelledby="dlg-cert-ia-title">
+        <div class="dialog__inner">
+            <header class="dialog__head">
+                <div>
+                    <p class="project__kind">Certificaciones. IBM y BIG school</p>
+                    <h3 class="dialog__title" id="dlg-cert-ia-title">IA generativa y agentes</h3>
+                </div>
+                <button class="dialog__close" type="button" data-dialog-close>
+                    <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+                    <span class="u-sr-only">Cerrar IA generativa y agentes</span>
+                </button>
+            </header>
+
+            <div class="dialog__grid">
+                <section class="dialog__wide">
+                    <h4>Qué es</h4>
+                    <p>Formación en inteligencia artificial generativa: la especialización Generative AI Fundamentals de IBM, de cinco cursos en Coursera, y un curso introductorio sobre agentes de IA de BIG school.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Qué aprendí</h4>
+                    <ul>
+                        <li>Conceptos, capacidades y aplicaciones de la IA generativa.</li>
+                        <li>Técnicas de prompt engineering para obtener los resultados buscados.</li>
+                        <li>Modelos fundacionales como GPT, DALL-E e IBM Granite.</li>
+                        <li>Plataformas como IBM watsonx y Hugging Face.</li>
+                        <li>Implicaciones éticas y uso responsable de la IA generativa.</li>
+                        <li>Uso práctico de herramientas como ChatGPT en laboratorios y proyectos.</li>
+                        <li>Cómo funcionan los agentes de IA y cómo pueden automatizar tareas.</li>
+                    </ul>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Certificados</h4>
+                    <ul class="cert-list">
+                        <li class="cert">
+                            <span class="cert__title">Generative AI Fundamentals (especialización, 5 cursos)</span>
+                            <span class="cert__meta">IBM · Coursera. 26 may 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/specialization/3MADVOIW4DMQ" target="_blank" rel="noopener" aria-label="Verificar: Generative AI Fundamentals (especialización, 5 cursos)">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Generative AI: Introduction and Applications</span>
+                            <span class="cert__meta">IBM · Coursera. 24 may 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/3I9UDR3UYS8Z" target="_blank" rel="noopener" aria-label="Verificar: Generative AI: Introduction and Applications">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Generative AI: Prompt Engineering Basics</span>
+                            <span class="cert__meta">IBM · Coursera. 24 may 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/QCR7JE8VPW6G" target="_blank" rel="noopener" aria-label="Verificar: Generative AI: Prompt Engineering Basics">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Generative AI: Foundation Models and Platforms</span>
+                            <span class="cert__meta">IBM · Coursera. 25 may 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/E0QDFT1Z09SY" target="_blank" rel="noopener" aria-label="Verificar: Generative AI: Foundation Models and Platforms">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Generative AI: Impact, Considerations, and Ethical Issues</span>
+                            <span class="cert__meta">IBM · Coursera. 26 may 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/GC6XHKU23U7G" target="_blank" rel="noopener" aria-label="Verificar: Generative AI: Impact, Considerations, and Ethical Issues">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Curso de IA. De 0 a Agentes (asistencia, 6 horas)</span>
+                            <span class="cert__meta">BIG school. 29 may 2026</span>
+                            <a class="cert__link" href="images/certificados/big-school-curso-ia-agentes.jpg" target="_blank" rel="noopener" aria-label="Ver certificado: Curso de IA. De 0 a Agentes (asistencia, 6 horas)">
+                                Ver certificado
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="dialog" id="dlg-cert-ti" aria-labelledby="dlg-cert-ti-title">
+        <div class="dialog__inner">
+            <header class="dialog__head">
+                <div>
+                    <p class="project__kind">Certificaciones. Google</p>
+                    <h3 class="dialog__title" id="dlg-cert-ti-title">Soporte TI, redes y sistemas operativos</h3>
+                </div>
+                <button class="dialog__close" type="button" data-dialog-close>
+                    <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+                    <span class="u-sr-only">Cerrar Soporte TI, redes y sistemas operativos</span>
+                </button>
+            </header>
+
+            <div class="dialog__grid">
+                <section class="dialog__wide">
+                    <h4>Qué es</h4>
+                    <p>Cursos de Google en Coursera sobre los fundamentos de la infraestructura informática: soporte técnico, redes de computadoras y sistemas operativos.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Qué aprendí</h4>
+                    <ul>
+                        <li>Fundamentos del soporte técnico: hardware, software y resolución de problemas.</li>
+                        <li>Cómo se comunican las redes de computadoras según el modelo TCP/IP y sus capas.</li>
+                        <li>Servicios de red como DNS y DHCP, y diagnóstico de problemas de conectividad.</li>
+                        <li>Uso de Windows y Linux, incluida la línea de comandos.</li>
+                        <li>Gestión de usuarios, permisos, paquetes de software y procesos.</li>
+                    </ul>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Certificados</h4>
+                    <ul class="cert-list">
+                        <li class="cert">
+                            <span class="cert__title">Technical Support Fundamentals</span>
+                            <span class="cert__meta">Google · Coursera. 1 nov 2024</span>
+                            <a class="cert__link" href="https://coursera.org/verify/YCGK5LWLOPUS" target="_blank" rel="noopener" aria-label="Verificar: Technical Support Fundamentals">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">The Bits and Bytes of Computer Networking</span>
+                            <span class="cert__meta">Google · Coursera. 2 nov 2024</span>
+                            <a class="cert__link" href="https://coursera.org/verify/FOH8WMWM9UWK" target="_blank" rel="noopener" aria-label="Verificar: The Bits and Bytes of Computer Networking">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Operating Systems and You: Becoming a Power User</span>
+                            <span class="cert__meta">Google · Coursera. 11 nov 2024</span>
+                            <a class="cert__link" href="https://coursera.org/verify/E8GC12II0YSP" target="_blank" rel="noopener" aria-label="Verificar: Operating Systems and You: Becoming a Power User">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="dialog" id="dlg-cert-lid" aria-labelledby="dlg-cert-lid-title">
+        <div class="dialog__inner">
+            <header class="dialog__head">
+                <div>
+                    <p class="project__kind">Certificaciones. University of Michigan</p>
+                    <h3 class="dialog__title" id="dlg-cert-lid-title">Liderazgo de equipos</h3>
+                </div>
+                <button class="dialog__close" type="button" data-dialog-close>
+                    <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+                    <span class="u-sr-only">Cerrar Liderazgo de equipos</span>
+                </button>
+            </header>
+
+            <div class="dialog__grid">
+                <section class="dialog__wide">
+                    <h4>Qué es</h4>
+                    <p>Cursos del programa Leading People and Teams de la Stephen M. Ross School of Business (University of Michigan) en Coursera, incluido su proyecto final.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Qué aprendí</h4>
+                    <ul>
+                        <li>Motivar a las personas y alinear sus objetivos con los del equipo.</li>
+                        <li>Influir en otros a través de redes de relaciones y la persuasión.</li>
+                        <li>Liderar equipos: su formación, la toma de decisiones y la colaboración.</li>
+                        <li>Gestionar el talento: selección, evaluación del desempeño y desarrollo.</li>
+                        <li>Aplicar estos conceptos en un proyecto final.</li>
+                    </ul>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Certificados</h4>
+                    <ul class="cert-list">
+                        <li class="cert">
+                            <span class="cert__title">Inspiring and Motivating Individuals</span>
+                            <span class="cert__meta">University of Michigan · Coursera. 28 oct 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/M79ZXGXD2IAR" target="_blank" rel="noopener" aria-label="Verificar: Inspiring and Motivating Individuals">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Influencing People</span>
+                            <span class="cert__meta">University of Michigan · Coursera. 29 oct 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/LH9ATJ7U5TQ6" target="_blank" rel="noopener" aria-label="Verificar: Influencing People">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Leading Teams</span>
+                            <span class="cert__meta">University of Michigan · Coursera. 29 oct 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/LLEZAYG6C7NB" target="_blank" rel="noopener" aria-label="Verificar: Leading Teams">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Managing Talent</span>
+                            <span class="cert__meta">University of Michigan · Coursera. 29 oct 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/CHXSDQHW6MMU" target="_blank" rel="noopener" aria-label="Verificar: Managing Talent">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Leading People and Teams Capstone</span>
+                            <span class="cert__meta">University of Michigan · Coursera. 29 oct 2025</span>
+                            <a class="cert__link" href="https://coursera.org/verify/JALATNHKP1G5" target="_blank" rel="noopener" aria-label="Verificar: Leading People and Teams Capstone">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog class="dialog" id="dlg-cert-mkt" aria-labelledby="dlg-cert-mkt-title">
+        <div class="dialog__inner">
+            <header class="dialog__head">
+                <div>
+                    <p class="project__kind">Certificaciones. Meta</p>
+                    <h3 class="dialog__title" id="dlg-cert-mkt-title">Marketing digital</h3>
+                </div>
+                <button class="dialog__close" type="button" data-dialog-close>
+                    <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+                    <span class="u-sr-only">Cerrar Marketing digital</span>
+                </button>
+            </header>
+
+            <div class="dialog__grid">
+                <section class="dialog__wide">
+                    <h4>Qué es</h4>
+                    <p>Cursos de Meta en Coursera sobre marketing y publicidad en redes sociales.</p>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Qué aprendí</h4>
+                    <ul>
+                        <li>Fundamentos del marketing en redes sociales.</li>
+                        <li>Gestión de la presencia de una marca en redes sociales.</li>
+                        <li>Fundamentos de la publicidad y creación de anuncios con Meta.</li>
+                        <li>Medición y optimización de campañas.</li>
+                    </ul>
+                </section>
+                <section class="dialog__wide">
+                    <h4>Certificados</h4>
+                    <ul class="cert-list">
+                        <li class="cert">
+                            <span class="cert__title">Introducción al marketing en redes sociales</span>
+                            <span class="cert__meta">Meta · Coursera. 4 oct 2024</span>
+                            <a class="cert__link" href="https://coursera.org/verify/E61ANIOHOV4I" target="_blank" rel="noopener" aria-label="Verificar: Introducción al marketing en redes sociales">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Gestión de redes sociales</span>
+                            <span class="cert__meta">Meta · Coursera. 8 oct 2024</span>
+                            <a class="cert__link" href="https://coursera.org/verify/CHA38MS12K96" target="_blank" rel="noopener" aria-label="Verificar: Gestión de redes sociales">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Fundamentos de la publicidad en redes sociales</span>
+                            <span class="cert__meta">Meta · Coursera. 9 oct 2024</span>
+                            <a class="cert__link" href="https://coursera.org/verify/XPMLUHFEYA8C" target="_blank" rel="noopener" aria-label="Verificar: Fundamentos de la publicidad en redes sociales">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Publicidad con Meta</span>
+                            <span class="cert__meta">Meta · Coursera. 10 oct 2024</span>
+                            <a class="cert__link" href="https://coursera.org/verify/1QU5UBDCKFRZ" target="_blank" rel="noopener" aria-label="Verificar: Publicidad con Meta">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                        <li class="cert">
+                            <span class="cert__title">Medir y optimizar campañas de marketing en redes sociales</span>
+                            <span class="cert__meta">Meta · Coursera. 11 oct 2024</span>
+                            <a class="cert__link" href="https://coursera.org/verify/9EMX90OKOSAV" target="_blank" rel="noopener" aria-label="Verificar: Medir y optimizar campañas de marketing en redes sociales">
+                                Verificar
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </dialog>
+
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+    <script src="js/vendor/gsap.min.js" defer></script>
+    <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="js/vendor/SplitText.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/animations.js" defer></script>
+</body>
+</html>
