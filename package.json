@@ -1,10 +1,10 @@
 {
   "name": "jeanpool-huaman-portfolio",
   "version": "1.0.0",
-  "description": "Portafolio de Jean Pool Huaman De La Cruz, estudiante de Ingeniería de Software (UPC).",
+  "description": "Portafolio de Jean Pool Huaman De La Cruz, estudiante de Ingenier\u00eda de Software (UPC).",
   "private": true,
   "scripts": {
-    "start": "node scripts/serve.js",
+    "start": "node init && node scripts/serve.js",
     "check": "node scripts/check.js"
   },
   "engines": {
